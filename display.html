@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>شاشة نداء العيادات</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="display-body">
+  <main class="display-shell">
+    <header class="display-header">
+      <div class="logo-mark">+</div>
+      <div>
+        <h1 id="centerName">مركز عبدالعزيز بن علي الشويعر الصحي بجلاجل</h1>
+        <p>شاشة عرض نداء المراجعين</p>
+      </div>
+    </header>
+
+    <section class="hero-card">
+      <div class="label">آخر نداء</div>
+      <div id="currentNumber" class="current-number">—</div>
+      <div id="currentClinic" class="current-clinic">لا يوجد نداء حالي</div>
+      <div id="currentMessage" class="current-message">يرجى التوجه إلى العيادة</div>
+    </section>
+
+    <section id="clinicsRow" class="clinics-row"></section>
+
+    <section class="history-card">
+      <h2>آخر النداءات</h2>
+      <div id="historyList" class="history-list"></div>
+    </section>
+  </main>
+
+  <script src="/display.js"></script>
+</body>
+</html>
